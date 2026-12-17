@@ -25,6 +25,7 @@ defluid-assignment/
 ├── src/
 │   ├── assets/            # 과제 제공 이미지와 아이콘, 샘플 배경
 │   ├── components/
+│   │   ├── newsletter/    # 뉴스레터 배경과 구독 폼
 │   │   └── profiles/      # 프로필 섹션과 카드
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
@@ -48,5 +49,7 @@ defluid-assignment/
 - `npm run preview` 빌드 후 `dist/` 결과 미리보기
 
 ## 문서 관리
+
+정적 화면에는 [Pexels 해변 사진](https://www.pexels.com/photo/1001682/)을 샘플 배경으로 사용합니다.
 
 프로젝트 구조가 바뀌면 같은 변경 작업에서 [AGENTS.md](./AGENTS.md)와 이 문서의 구조 설명을 함께 갱신합니다.
