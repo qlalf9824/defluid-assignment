@@ -34,6 +34,16 @@
 }
 
 @layer components {
+  .page-container {
+    @apply mx-auto w-full max-w-[1680px] px-5 sm:px-10 xl:px-20;
+  }
+
+  @media (width < 48rem) {
+    .page-container .type-section {
+      @apply text-[34px]/[44px];
+    }
+  }
+
   .type-section {
     @apply font-exo text-[48px]/[72px] font-normal tracking-design;
   }

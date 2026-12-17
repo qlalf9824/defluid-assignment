@@ -8,7 +8,8 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | --- | --- |
 | `index.html`, `src/main.tsx` | Provide the HTML entry point and mount the React app. |
 | `src/App.tsx` | Compose the main screen. |
-| `src/components/` | Group components by section and keep shared UI here. |
+| `src/assets/` | Store local images and icons. |
+| `src/components/profiles/` | Render the profile section and individual profile cards. |
 | `src/styles/index.css` | Register Tailwind CSS 4 theme colors, local web fonts, and typography classes. |
 | `PLAN.md` | Track design decisions, section tasks, and acceptance checks. |
 | `package.json`, `package-lock.json` | Define npm scripts and dependencies and lock resolved versions. |

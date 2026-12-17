@@ -23,9 +23,11 @@ npm run dev
 ```text
 defluid-assignment/
 ├── src/
+│   ├── assets/            # 과제 제공 이미지와 아이콘, 샘플 배경
+│   ├── components/
+│   │   └── profiles/      # 프로필 섹션과 카드
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
-│   ├── components/        # 섹션별 UI와 공용 컴포넌트
 │   └── styles/
 │       └── index.css      # Tailwind 테마, 웹폰트, 타이포그래피
 ├── index.html             # 앱을 불러오는 HTML

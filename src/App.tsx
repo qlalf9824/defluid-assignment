@@ -1,7 +1,9 @@
+import ProfilesSection from './components/profiles/ProfilesSection'
+
 export default function App() {
   return (
     <main>
-      <h1>defluid-assignment</h1>
+      <ProfilesSection />
     </main>
   )
 }
