@@ -10,6 +10,7 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/App.tsx` | Compose the main screen. |
 | `src/assets/` | Store local images and icons. |
 | `src/components/newsletter/` | Render the full-width background, subscription form, and validation states. |
+| `src/components/places/` | Keep place data, filter controls, the card grid, and empty results together. |
 | `src/components/profiles/` | Render the profile section and individual profile cards. |
 | `src/styles/index.css` | Register Tailwind CSS 4 theme colors, local web fonts, and typography classes. |
 | `PLAN.md` | Track design decisions, section tasks, and acceptance checks. |

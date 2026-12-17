@@ -26,6 +26,7 @@ defluid-assignment/
 │   ├── assets/            # 과제 제공 이미지와 아이콘, 샘플 배경
 │   ├── components/
 │   │   ├── newsletter/    # 뉴스레터 배경과 구독 폼
+│   │   ├── places/        # 장소 데이터, 필터, 카드 그리드
 │   │   └── profiles/      # 프로필 섹션과 카드
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
