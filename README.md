@@ -1,0 +1,44 @@
+# defluid-assignment
+
+디플루이드 채용 과제의 Figma 시안을 React, TypeScript, Vite로 구현하는 프론트엔드 프로젝트입니다.
+
+## 설치 및 실행
+
+Node.js 24 이상과 npm을 권장합니다. 이미 프로젝트를 내려받았다면 프로젝트 루트에서 `npm ci`부터 실행하세요.
+
+```sh
+git clone https://github.com/qlalf9824/defluid-assignment.git
+cd defluid-assignment
+npm ci
+npm run dev
+```
+
+터미널에 표시되는 `Local` 주소를 브라우저에서 엽니다.
+
+## 프로젝트 구조
+
+```text
+defluid-assignment/
+├── src/
+│   ├── main.tsx           # React 앱 진입점
+│   ├── App.tsx            # 최상위 화면 컴포넌트
+│   └── index.css          # 전역 스타일
+├── index.html             # 앱을 불러오는 HTML
+├── package.json           # 의존성과 실행 스크립트
+├── package-lock.json      # 의존성 버전 고정
+├── vite.config.ts         # 개발 서버와 빌드 설정
+├── tsconfig*.json         # TypeScript 설정
+├── eslint.config.js       # 코드 검사 규칙
+├── AGENTS.md              # 작업 및 커밋 규칙
+└── README.md              # 프로젝트 안내
+```
+
+## 검사 및 빌드
+
+- `npm run lint` 코드 검사
+- `npm run build` 타입 검사 및 배포용 빌드
+- `npm run preview` 빌드 후 `dist/` 결과 미리보기
+
+## 문서 관리
+
+프로젝트 구조가 바뀌면 같은 변경 작업에서 [AGENTS.md](./AGENTS.md)와 이 문서의 구조 설명을 함께 갱신합니다.
