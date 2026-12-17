@@ -8,12 +8,18 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | --- | --- |
 | `index.html`, `src/main.tsx` | Provide the HTML entry point and mount the React app. |
 | `src/App.tsx` | Compose the main screen. |
-| `src/index.css` | Define global styles. |
+| `src/components/` | Group components by section and keep shared UI here. |
+| `src/styles/index.css` | Register Tailwind CSS 4 theme colors, local web fonts, and typography classes. |
+| `PLAN.md` | Track design decisions, section tasks, and acceptance checks. |
 | `package.json`, `package-lock.json` | Define npm scripts and dependencies and lock resolved versions. |
 | `vite.config.ts`, `tsconfig*.json`, `eslint.config.js` | Configure Vite, TypeScript, and ESLint, respectively. |
 | `README.md`, `AGENTS.md` | Document project setup in Korean and agent instructions in English. |
 
 ## Development rules
+
+- Follow the [design spec](https://recruit.dfluid.kr/spec.html) and `PLAN.md`. Build static layouts and visual states before adding behavior or network requests.
+- Compose one component per section in `App.tsx`. Keep repeated elements and independently testable controls in their section folder. Move components to a shared folder only when multiple sections use the same behavior and markup.
+- Reuse Tailwind theme colors and `type-*` classes from `src/styles/index.css`. Keep layout utilities in JSX. Use the same text style for an input and its placeholder.
 
 - Follow existing naming and formatting conventions. Keep changes focused on the requested task.
 - Use npm for dependency management. Update `package-lock.json` whenever dependencies change.

@@ -2,6 +2,9 @@
 
 디플루이드 채용 과제의 Figma 시안을 React, TypeScript, Vite로 구현하는 프론트엔드 프로젝트입니다.
 
+스타일은 Tailwind CSS 4를 사용합니다. Exo 2와 Montserrat는 Fontsource로 번들에 포함합니다.
+섹션별 구현 순서와 디자인 기준은 [작업 계획](./PLAN.md)에서 확인할 수 있습니다.
+
 ## 설치 및 실행
 
 Node.js 24 이상과 npm을 권장합니다. 이미 프로젝트를 내려받았다면 프로젝트 루트에서 `npm ci`부터 실행하세요.
@@ -22,13 +25,16 @@ defluid-assignment/
 ├── src/
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
-│   └── index.css          # 전역 스타일
+│   ├── components/        # 섹션별 UI와 공용 컴포넌트
+│   └── styles/
+│       └── index.css      # Tailwind 테마, 웹폰트, 타이포그래피
 ├── index.html             # 앱을 불러오는 HTML
 ├── package.json           # 의존성과 실행 스크립트
 ├── package-lock.json      # 의존성 버전 고정
 ├── vite.config.ts         # 개발 서버와 빌드 설정
 ├── tsconfig*.json         # TypeScript 설정
 ├── eslint.config.js       # 코드 검사 규칙
+├── PLAN.md                # 디자인 기준과 섹션별 작업 계획
 ├── AGENTS.md              # 작업 및 커밋 규칙
 └── README.md              # 프로젝트 안내
 ```
