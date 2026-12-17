@@ -45,7 +45,7 @@ defluid-assignment/
 ├── .env.example           # 서버 환경변수 예시
 ├── api/                   # Vercel에서 서버 함수로 실행되는 API 진입점 모음
 │   └── background.ts      # 서버에서 Unsplash 배경 사진을 조회하는 GET /api/background 핸들러
-├── tests/                 # 배경 API와 저장 동작 테스트
+├── tests/                 # 배경 API, 저장 동작, 이메일 검증 테스트
 ├── src/
 │   ├── assets/            # 과제 제공 이미지와 아이콘
 │   ├── components/
@@ -61,7 +61,8 @@ defluid-assignment/
 │   │   └── profile.ts     # 프로필 데이터 타입
 │   ├── utils/
 │   │   ├── storage.ts     # localStorage 읽기와 쓰기
-│   │   └── shuffle.ts     # 원본을 유지하며 배열을 섞는 함수
+│   │   ├── shuffle.ts     # 원본을 유지하며 배열을 섞는 함수
+│   │   └── validation.ts  # 이메일 입력 상태 판별
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
 │   └── styles/
@@ -80,7 +81,7 @@ defluid-assignment/
 ## 검사 및 빌드
 
 - `npm run lint` 코드 검사
-- `node --test tests/background.test.mjs` 실제 키 없이 배경 API와 저장 동작 검사
+- `node --test` 실제 키 없이 배경 API, 저장 동작, 이메일 형식 검사
 - `npm run build` 타입 검사 및 배포용 빌드
 - `npm run preview` 빌드 후 `dist/` 결과 미리보기
 

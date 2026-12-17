@@ -15,7 +15,8 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/hooks/useBackgroundImage.ts` | Preload the background before displaying and saving it. |
 | `src/services/image.ts`, `src/types/image.ts` | Validate, fetch, and cache background metadata. |
 | `src/utils/storage.ts` | Handle unavailable browser storage and malformed JSON. |
-| `tests/background.test.mjs` | Run `node --test tests/background.test.mjs` without real credentials. |
+| `tests/` | Run `node --test` for background and email validation tests without real credentials. |
+| `src/utils/validation.ts` | Derive email status on every edit. Empty input clears errors and disables submission. |
 | `src/components/places/` | Keep place data, filter controls, the card grid, and empty results together. |
 | `src/components/profiles/` | Initialize cards with `useState(getProfiles)` and preserve their order across renders. |
 | `src/services/profile.ts` | Keep mock profiles private and return a shuffled copy from `getProfiles()`. |
@@ -28,6 +29,8 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `README.md`, `AGENTS.md` | Document project setup in Korean and agent instructions in English. |
 
 ## Development rules
+
+- Define named event handlers above the component's JSX return. Pass references such as `onSubmit={handleSubmit}` in JSX and avoid inline event callbacks.
 
 - Start every code comment with `NOTE:` after the comment delimiter (for example, `// NOTE: ...`). Keep comments brief and explain why a design choice is necessary when the reason is unclear from the code.
 
