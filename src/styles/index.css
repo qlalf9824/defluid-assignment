@@ -34,6 +34,30 @@
 }
 
 @layer components {
+  .places-list {
+    scrollbar-width: none;
+  }
+
+  .places-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Reserve one gap before each partially visible card. */
+  @media (48rem <= width < 64rem) {
+    .places-list { grid-auto-columns: calc((100% - --spacing(5)) / 2); }
+    .places-list:has(> :nth-child(3)) { grid-auto-columns: calc((100% - --spacing(10)) / 2.5); }
+  }
+
+  @media (64rem <= width < 80rem) {
+    .places-list { grid-auto-columns: calc((100% - --spacing(10)) / 3); }
+    .places-list:has(> :nth-child(4)) { grid-auto-columns: calc((100% - --spacing(15)) / 3.5); }
+  }
+
+  @media (width >= 80rem) {
+    .places-list { grid-auto-columns: calc((100% - --spacing(15)) / 4); }
+    .places-list:has(> :nth-child(5)) { grid-auto-columns: calc((100% - --spacing(20)) / 4.5); }
+  }
+
   .page-container {
     @apply mx-auto w-full max-w-[1680px] px-5 sm:px-10 xl:px-20;
   }

@@ -16,7 +16,7 @@ export default function PlacesSection({ results = places }: { results?: Place[] 
           role="region"
           aria-label="Places"
           tabIndex={0}
-          className="grid auto-cols-[100%] grid-flow-col snap-x snap-proximity gap-5 overflow-x-auto focus-visible:outline-offset-4 md:auto-cols-[calc((100%_-_1.25rem)/2)] lg:auto-cols-[calc((100%_-_3.75rem)/4)]"
+          className="places-list grid grid-cols-1 gap-5 focus-visible:outline-offset-4 md:grid-flow-col md:grid-cols-none md:snap-x md:snap-proximity md:overflow-x-auto"
         >
           {results.map(place => <PlaceCard key={place.id} place={place} />)}
         </div>
