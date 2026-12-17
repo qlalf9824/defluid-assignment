@@ -2,7 +2,7 @@ import type { Place } from './places'
 
 export default function PlaceCard({ place }: { place: Place }) {
   return (
-    <article className="min-h-[415px] rounded-[10px] bg-card p-5 pt-[15px]">
+    <article className="min-h-[415px] snap-start rounded-[10px] bg-card p-5 pt-[15px]">
       <div className="mb-2 flex items-baseline justify-between gap-2">
         <h3 className="type-card-title">{place.title}</h3>
         <span className="type-card-year">{place.year}</span>
