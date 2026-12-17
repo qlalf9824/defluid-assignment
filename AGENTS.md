@@ -11,7 +11,10 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/assets/` | Store local images and icons. |
 | `src/components/newsletter/` | Render the full-width background, subscription form, and validation states. |
 | `src/components/places/` | Keep place data, filter controls, the card grid, and empty results together. |
-| `src/components/profiles/` | Render the profile section and individual profile cards. |
+| `src/components/profiles/` | Initialize cards with `useState(getProfiles)` and preserve their order across renders. |
+| `src/services/profile.ts` | Keep mock profiles private and return a shuffled copy from `getProfiles()`. |
+| `src/types/profile.ts` | Define the shared `Profile` type for the service and UI. |
+| `src/utils/shuffle.ts` | Shuffle a copy of an array using Fisher–Yates. |
 | `src/styles/index.css` | Register Tailwind CSS 4 theme colors, local web fonts, and typography classes. |
 | `PLAN.md` | Track design decisions, section tasks, and acceptance checks. |
 | `package.json`, `package-lock.json` | Define npm scripts and dependencies and lock resolved versions. |
@@ -29,6 +32,8 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 - Never edit or commit generated files in `node_modules/` or `dist/`.
 
 ## Git workflow
+
+- Agree on the implementation plan with the user before each task. Share validation results and wait for explicit approval before committing.
 
 - Work and commit directly on `main`. Do not create separate branches for this assignment.
 - Make one commit per completed task. Include the implementation, related tests, and required documentation updates in the same commit.

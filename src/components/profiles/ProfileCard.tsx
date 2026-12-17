@@ -1,10 +1,8 @@
-type ProfileProps = {
-  image: string
-  title: string
-  description: string
-}
+import type { Profile } from '../../types/profile'
 
-export default function ProfileCard({ image, title, description }: ProfileProps) {
+export default function ProfileCard({ profile }: { profile: Profile }) {
+  const { image, title, description } = profile
+
   return (
     <article className="flex flex-col items-start">
       <img className="size-[108px] rounded-full" src={image} alt="" />

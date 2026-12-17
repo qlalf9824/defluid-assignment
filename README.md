@@ -28,6 +28,12 @@ defluid-assignment/
 │   │   ├── newsletter/    # 뉴스레터 배경과 구독 폼
 │   │   ├── places/        # 장소 데이터, 필터, 카드 그리드
 │   │   └── profiles/      # 프로필 섹션과 카드
+│   ├── services/
+│   │   └── profile.ts     # 임시 프로필 데이터를 섞어 반환
+│   ├── types/
+│   │   └── profile.ts     # 프로필 데이터 타입
+│   ├── utils/
+│   │   └── shuffle.ts     # 원본을 유지하며 배열을 섞는 함수
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
 │   └── styles/
