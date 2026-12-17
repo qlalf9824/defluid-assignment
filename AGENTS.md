@@ -10,6 +10,12 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/App.tsx` | Compose the main screen. |
 | `src/assets/` | Store local images and icons. |
 | `src/components/newsletter/` | Render the full-width background, subscription form, and validation states. |
+| `api/background.ts` | Use the named handler factory for Vite dev/preview and the default export for Vercel. |
+| `.env.example` | Document the server-only UNSPLASH_ACCESS_KEY variable. |
+| `src/hooks/useBackgroundImage.ts` | Preload the background before displaying and saving it. |
+| `src/services/image.ts`, `src/types/image.ts` | Validate, fetch, and cache background metadata. |
+| `src/utils/storage.ts` | Handle unavailable browser storage and malformed JSON. |
+| `tests/background.test.mjs` | Run `node --test tests/background.test.mjs` without real credentials. |
 | `src/components/places/` | Keep place data, filter controls, the card grid, and empty results together. |
 | `src/components/profiles/` | Initialize cards with `useState(getProfiles)` and preserve their order across renders. |
 | `src/services/profile.ts` | Keep mock profiles private and return a shuffled copy from `getProfiles()`. |
@@ -22,6 +28,8 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `README.md`, `AGENTS.md` | Document project setup in Korean and agent instructions in English. |
 
 ## Development rules
+
+- Start every code comment with `NOTE:` after the comment delimiter (for example, `// NOTE: ...`). Keep comments brief and explain why a design choice is necessary when the reason is unclear from the code.
 
 - Follow the [design spec](https://recruit.dfluid.kr/spec.html) and `PLAN.md`. Build static layouts and visual states before adding behavior or network requests.
 - Compose one component per section in `App.tsx`. Keep repeated elements and independently testable controls in their section folder. Move components to a shared folder only when multiple sections use the same behavior and markup.
