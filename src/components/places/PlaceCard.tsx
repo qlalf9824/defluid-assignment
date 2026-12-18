@@ -1,4 +1,4 @@
-import type { Place } from './places'
+import type { Place } from '../../types/place'
 
 export default function PlaceCard({ place }: { place: Place }) {
   return (

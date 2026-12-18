@@ -47,17 +47,19 @@ defluid-assignment/
 │   └── background.ts      # 서버에서 Unsplash 배경 사진을 조회하는 GET /api/background 핸들러
 ├── tests/                 # 배경 API, 저장 동작, 이메일 검증 테스트
 ├── src/
-│   ├── assets/            # 과제 제공 이미지와 아이콘
+│   ├── assets/            # 이미지와 아이콘
 │   ├── components/
 │   │   ├── newsletter/    # 뉴스레터 배경과 구독 폼
-│   │   ├── places/        # 장소 데이터, 필터, 카드 그리드
+│   │   ├── places/        # 대륙·연도 필터와 장소 카드 그리드
 │   │   └── profiles/      # 프로필 섹션과 카드
 │   ├── hooks/             # 뉴스레터 배경 로딩 상태
 │   ├── services/
 │   │   ├── image.ts       # 배경 조회, 저장, 중복 요청 방지
+│   │   ├── place.ts       # 장소 12곳의 데이터와 대륙 필터
 │   │   └── profile.ts     # 임시 프로필 데이터를 섞어 반환
 │   ├── types/
 │   │   ├── image.ts       # 배경 이미지 타입
+│   │   ├── place.ts       # 장소 타입과 대륙 상수, 필터 타입
 │   │   └── profile.ts     # 프로필 데이터 타입
 │   ├── utils/
 │   │   ├── storage.ts     # localStorage 읽기와 쓰기

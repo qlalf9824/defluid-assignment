@@ -17,7 +17,9 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/utils/storage.ts` | Handle unavailable browser storage and malformed JSON. |
 | `tests/` | Run `node --test` for background and email validation tests without real credentials. |
 | `src/utils/validation.ts` | Derive email status on every edit. Empty input clears errors and disables submission. |
-| `src/components/places/` | Keep place data, filter controls, the card grid, and empty results together. |
+| `src/components/places/` | Keep selected filters in PlacesSection and derive the visible cards from them. |
+| `src/services/place.ts` | Store the 12 place records and filter them by continent. |
+| `src/types/place.ts` | Share place types and continent constants. Only the filter accepts All. |
 | `src/components/profiles/` | Initialize cards with `useState(getProfiles)` and preserve their order across renders. |
 | `src/services/profile.ts` | Keep mock profiles private and return a shuffled copy from `getProfiles()`. |
 | `src/types/profile.ts` | Define the shared `Profile` type for the service and UI. |
