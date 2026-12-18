@@ -1,6 +1,6 @@
-import portrait from '../assets/profile-1.png'
-import sideProfile from '../assets/profile-2.png'
-import cat from '../assets/profile-3.png'
+import portrait from '../assets/profile-1.webp'
+import sideProfile from '../assets/profile-2.webp'
+import cat from '../assets/profile-3.webp'
 import type { Profile } from '../types/profile'
 import { shuffle } from '../utils/shuffle'
 

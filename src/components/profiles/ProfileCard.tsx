@@ -5,7 +5,7 @@ export default function ProfileCard({ profile }: { profile: Profile }) {
 
   return (
     <article className="flex flex-col items-start">
-      <img className="size-[108px] rounded-full" src={image} alt="" />
+      <img className="size-[108px] rounded-full" src={image} alt="" width={108} height={108} />
       <h2 className="type-heading mt-10">{title}</h2>
       <p className="type-body my-6 grow text-copy">{description}</p>
       <a className="type-link text-link hover:text-link-hover focus-visible:outline-offset-4"

@@ -8,7 +8,7 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | --- | --- |
 | `index.html`, `src/main.tsx` | Provide the HTML entry point and mount the React app. |
 | `src/App.tsx` | Compose the main screen. |
-| `src/assets/` | Store local images and icons. |
+| `src/assets/` | Store WebP profiles and place photos, icons, and photo credits in `CREDITS.md`. |
 | `src/components/newsletter/` | Render the full-width background, subscription form, and validation states. |
 | `api/background.ts` | Use the named handler factory for Vite dev/preview and the default export for Vercel. |
 | `.env.example` | Document the server-only UNSPLASH_ACCESS_KEY variable. |

@@ -7,7 +7,15 @@ export default function PlaceCard({ place }: { place: Place }) {
         <h3 className="type-card-title">{place.title}</h3>
         <span className="type-card-year">{place.year}</span>
       </div>
-      <img className="aspect-[360/227] w-full rounded-[5px] object-cover" src={place.image} alt="" />
+      <img
+        className="aspect-[360/227] w-full rounded-[5px] object-cover"
+        src={place.image}
+        alt=""
+        width={360}
+        height={227}
+        loading="lazy"
+        decoding="async"
+      />
       <p className="type-card-body mt-5 line-clamp-6">{place.description}</p>
     </article>
   )
