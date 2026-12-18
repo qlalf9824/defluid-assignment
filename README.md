@@ -49,14 +49,16 @@ defluid-assignment/
 ├── .env.example           # 서버 환경변수 예시
 ├── api/                   # Vercel에서 서버 함수로 실행되는 API 진입점 모음
 │   └── background.ts      # 서버에서 Unsplash 배경 사진을 조회하는 GET /api/background 핸들러
-├── tests/                 # 배경 API, 저장 동작, 이메일 검증 테스트
+├── tests/                 # 배경 API, 저장, 이메일 검증, 장소 필터와 연도 계산 테스트
 ├── src/
 │   ├── assets/            # 이미지와 아이콘
 │   ├── components/
 │   │   ├── newsletter/    # 뉴스레터 배경과 구독 폼
 │   │   ├── places/        # 대륙·연도 필터와 장소 카드 그리드
 │   │   └── profiles/      # 프로필 섹션과 카드
-│   ├── hooks/             # 뉴스레터 배경 로딩 상태
+│   ├── hooks/
+│   │   ├── useBackgroundImage.ts  # 뉴스레터 배경 로딩 상태
+│   │   └── useYearRangeSlider.ts  # 연도 선택, 드래그와 키보드 입력 처리
 │   ├── services/
 │   │   ├── image.ts       # 배경 조회, 저장, 중복 요청 방지
 │   │   ├── place.ts       # 장소 12곳의 데이터와 대륙·연도 필터
@@ -68,7 +70,8 @@ defluid-assignment/
 │   ├── utils/
 │   │   ├── storage.ts     # localStorage 읽기와 쓰기
 │   │   ├── shuffle.ts     # 원본을 유지하며 배열을 섞는 함수
-│   │   └── validation.ts  # 이메일 입력 상태 판별
+│   │   ├── validation.ts  # 이메일 입력 상태 판별
+│   │   └── yearRange.ts   # 슬라이더 위치와 연도 범위 계산
 │   ├── main.tsx           # React 앱 진입점
 │   ├── App.tsx            # 최상위 화면 컴포넌트
 │   └── styles/

@@ -15,7 +15,9 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/hooks/useBackgroundImage.ts` | Preload the background before displaying and saving it. |
 | `src/services/image.ts`, `src/types/image.ts` | Validate, fetch, and cache background metadata. |
 | `src/utils/storage.ts` | Handle unavailable browser storage and malformed JSON. |
-| `tests/` | Run `node --test` for background, email validation, and place filter tests without real credentials. |
+| `tests/` | Run `node --test` for background, email validation, place filters, and year range calculations without real credentials. |
+| `src/hooks/useYearRangeSlider.ts` | Handle pointer and keyboard interactions while PlacesSection owns the selected range. |
+| `src/utils/yearRange.ts` | Calculate the nearest stop, fixed endpoint, and ordered range without DOM dependencies. |
 | `src/utils/validation.ts` | Derive email status on every edit. Empty input clears errors and disables submission. |
 | `src/components/places/` | Keep selected filters in PlacesSection and derive the visible cards from them. |
 | `src/services/place.ts` | Filter the 12 places by continent and inclusive year range. |
