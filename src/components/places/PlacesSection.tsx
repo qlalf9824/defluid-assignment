@@ -1,16 +1,18 @@
 import { useState } from 'react'
 import { getPlaces } from '../../services/place'
-import { ALL_CONTINENTS, type ContinentFilterValue } from '../../types/place'
+import { ALL_CONTINENTS, FULL_YEAR_RANGE, type ContinentFilterValue, type YearRange } from '../../types/place'
 import ContinentFilter from './ContinentFilter'
 import PlaceCard from './PlaceCard'
 import YearRangeSlider from './YearRangeSlider'
 
 export default function PlacesSection() {
   const [continent, setContinent] = useState<ContinentFilterValue>(ALL_CONTINENTS)
-  const results = getPlaces(continent)
+  const [years, setYears] = useState<YearRange>(FULL_YEAR_RANGE)
+  const results = getPlaces(continent, years)
 
   function handleReset() {
     setContinent(ALL_CONTINENTS)
+    setYears(FULL_YEAR_RANGE)
   }
 
   return (
@@ -18,11 +20,11 @@ export default function PlacesSection() {
       <h2 className="type-section">Duis tincidunt ut ligula vitae mollis.</h2>
       <div className="my-10 flex flex-wrap items-center gap-5 md:mt-[59px] md:mb-[67px]">
         <ContinentFilter value={continent} onChange={setContinent} />
-        <YearRangeSlider />
+        <YearRangeSlider value={years} onChange={setYears} />
       </div>
       {results.length ? (
         <div
-          key={continent}
+          key={`${continent}-${years.join('-')}`}
           role="region"
           aria-label="Places"
           tabIndex={0}

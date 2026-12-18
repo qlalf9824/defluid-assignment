@@ -15,11 +15,11 @@ Implement the Defluid hiring assignment from the Figma design using React, TypeS
 | `src/hooks/useBackgroundImage.ts` | Preload the background before displaying and saving it. |
 | `src/services/image.ts`, `src/types/image.ts` | Validate, fetch, and cache background metadata. |
 | `src/utils/storage.ts` | Handle unavailable browser storage and malformed JSON. |
-| `tests/` | Run `node --test` for background and email validation tests without real credentials. |
+| `tests/` | Run `node --test` for background, email validation, and place filter tests without real credentials. |
 | `src/utils/validation.ts` | Derive email status on every edit. Empty input clears errors and disables submission. |
 | `src/components/places/` | Keep selected filters in PlacesSection and derive the visible cards from them. |
-| `src/services/place.ts` | Store the 12 place records and filter them by continent. |
-| `src/types/place.ts` | Share place types and continent constants. Only the filter accepts All. |
+| `src/services/place.ts` | Filter the 12 places by continent and inclusive year range. |
+| `src/types/place.ts` | Share place types, continent constants, and the four fixed year stops. Only the filter accepts All. |
 | `src/components/profiles/` | Initialize cards with `useState(getProfiles)` and preserve their order across renders. |
 | `src/services/profile.ts` | Keep mock profiles private and return a shuffled copy from `getProfiles()`. |
 | `src/types/profile.ts` | Define the shared `Profile` type for the service and UI. |

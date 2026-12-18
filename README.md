@@ -38,6 +38,10 @@ npm run dev
 
 로컬 개발과 미리보기에서는 Vite 미들웨어가 `api/background.ts`의 `backgroundHandler`를 사용합니다. Vercel에서는 같은 파일의 기본 내보내기가 `GET /api/background` 요청을 처리합니다. 정적 파일인 `dist/`만 업로드하면 새 사진을 조회할 수 없습니다.
 
+## 장소 필터
+
+대륙과 연도를 함께 적용합니다. 처음에는 전체 12장을 표시합니다. 1000, 1300, 1700, 2000 중 두 지점을 차례로 선택하거나 범위 끝을 드래그해 조정합니다. 키보드에서는 Tab으로 연도에 포커스를 두고 방향키로 조정합니다. 선택한 구간은 양 끝 연도를 포함합니다. 결과가 없으면 `Reset filters`로 두 필터를 초기화할 수 있습니다.
+
 ## 프로젝트 구조
 
 ```text
@@ -55,11 +59,11 @@ defluid-assignment/
 │   ├── hooks/             # 뉴스레터 배경 로딩 상태
 │   ├── services/
 │   │   ├── image.ts       # 배경 조회, 저장, 중복 요청 방지
-│   │   ├── place.ts       # 장소 12곳의 데이터와 대륙 필터
+│   │   ├── place.ts       # 장소 12곳의 데이터와 대륙·연도 필터
 │   │   └── profile.ts     # 임시 프로필 데이터를 섞어 반환
 │   ├── types/
 │   │   ├── image.ts       # 배경 이미지 타입
-│   │   ├── place.ts       # 장소 타입과 대륙 상수, 필터 타입
+│   │   ├── place.ts       # 장소 타입과 대륙·연도 필터 상수 및 타입
 │   │   └── profile.ts     # 프로필 데이터 타입
 │   ├── utils/
 │   │   ├── storage.ts     # localStorage 읽기와 쓰기
@@ -83,7 +87,7 @@ defluid-assignment/
 ## 검사 및 빌드
 
 - `npm run lint` 코드 검사
-- `node --test` 실제 키 없이 배경 API, 저장 동작, 이메일 형식 검사
+- `node --test` 실제 키 없이 배경 API, 저장 동작, 이메일 형식, 장소 필터 검사
 - `npm run build` 타입 검사 및 배포용 빌드
 - `npm run preview` 빌드 후 `dist/` 결과 미리보기
 

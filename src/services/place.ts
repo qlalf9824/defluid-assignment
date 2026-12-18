@@ -10,11 +10,13 @@ import forbiddenCity from '../assets/card-forbidden-city.jpg'
 import harbourBridge from '../assets/card-sydney-harbour-bridge.jpg'
 import himeji from '../assets/card-himeji-castle.jpg'
 import goldenGate from '../assets/card-golden-gate-bridge.jpg'
-import { ALL_CONTINENTS, CONTINENT, type ContinentFilterValue, type Place } from '../types/place'
+import { ALL_CONTINENTS, CONTINENT, type ContinentFilterValue, type Place, type YearRange } from '../types/place'
 
-export function getPlaces(continent: ContinentFilterValue): readonly Place[] {
-  if (continent === ALL_CONTINENTS) return places
-  return places.filter(place => place.continent === continent)
+export function getPlaces(continent: ContinentFilterValue, [start, end]: YearRange): readonly Place[] {
+  return places.filter(place =>
+    (continent === ALL_CONTINENTS || place.continent === continent)
+    && place.year >= start && place.year <= end
+  )
 }
 
 const places: readonly Place[] = [
